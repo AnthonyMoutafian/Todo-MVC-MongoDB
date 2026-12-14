@@ -19,7 +19,7 @@ const cors = require("cors");
 var app = express();
 mongoose
   .connect(
-    "mongodb+srv://AnthonyMou:Ant2026@anthony.uftgglj.mongodb.net/Todo?appName=Anthony",
+    process.env.MONGODB_URI
   )
   .then(() => {
     console.log("DB CONNECTED");
